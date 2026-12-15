@@ -1,0 +1,14 @@
+{
+  "name": "暖屿 WarmHarbor",
+  "short_name": "暖屿",
+  "description": "多模型群聊移动工作流",
+  "start_url": "/#/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fffdf7",
+  "theme_color": "#ff9a3c",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "/assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

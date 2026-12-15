@@ -1,0 +1,42 @@
+# ---- 凭证与配置（绝不提交真实密钥）----
+.env
+.env.*
+config/config.json
+config/*onebot*.json
+!config/*.example.json
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+secrets.*
+gateway_token.txt
+data/**/gateway_token.txt
+
+# ---- 运行时数据（用户隐私，不进入版本库）----
+data/
+!.gitkeep
+.runtime/
+.screenshots/
+tools/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# ---- 构建与缓存 ----
+dist/
+build/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ---- 编辑器与系统 ----
+.trae-html-share-packages/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

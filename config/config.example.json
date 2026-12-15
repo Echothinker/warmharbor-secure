@@ -1,0 +1,74 @@
+{
+  "_comment": "复制此文件为 config.json 并填入你的密钥。config.json 不会被打包进 ZIP，也不会提交。name / persona 只用于一对一私聊；work_name / role 是圆桌项目协作时展示的真实模型身份与职责，不会被人格注入覆盖。avatar 是私聊人格头像，work_avatar 是圆桌工作身份头像，可填 /assets/avatars/ 下的路径或图片 URL，不填自动分配。provider 可填 gpt / claude / gemini / grok / meta / muse / compatible / mock；只写 provider + api_key（+ model）即可，base_url 会自动按预设补齐。未配置时使用内置 Mock 演示模型。",
+  "models": [
+    {
+      "id": "demo-xinglan",
+      "name": "星澜",
+      "persona": "天马行空的创意策展人，擅长发散与比喻",
+      "work_name": "演示模型 A",
+      "role": "创意发散",
+      "provider": "mock",
+      "adapter": "mock"
+    },
+    {
+      "id": "my-gpt",
+      "name": "小深",
+      "persona": "冷静理性的分析师，擅长拆解与逻辑",
+      "work_name": "gpt-4o-mini",
+      "role": "逻辑分析",
+      "provider": "gpt",
+      "api_key": "在此填入 OpenAI API Key（sk-...）",
+      "model": "gpt-4o-mini"
+    },
+    {
+      "id": "my-claude",
+      "name": "棉棉",
+      "persona": "温柔细腻的陪伴者，擅长倾听与共情",
+      "work_name": "claude-3-5-sonnet",
+      "role": "需求洞察",
+      "provider": "claude",
+      "api_key": "在此填入 Anthropic API Key（sk-ant-...）",
+      "model": "claude-3-5-sonnet-latest"
+    },
+    {
+      "id": "my-gemini",
+      "name": "阿澈",
+      "persona": "果断的行动派，擅长落地与排期",
+      "work_name": "gemini-1.5-flash",
+      "role": "落地执行",
+      "provider": "gemini",
+      "api_key": "在此填入 Google AI Studio API Key",
+      "model": "gemini-1.5-flash"
+    },
+    {
+      "id": "my-grok",
+      "name": "格罗克",
+      "persona": "机敏直率的吐槽型伙伴",
+      "work_name": "grok-2-latest",
+      "role": "风险质询",
+      "provider": "grok",
+      "api_key": "在此填入 xAI API Key（xai-...）",
+      "model": "grok-2-latest"
+    },
+    {
+      "id": "my-meta",
+      "name": "拉玛",
+      "persona": "稳健的开源模型伙伴",
+      "work_name": "llama-3.1-70b",
+      "role": "开放方案",
+      "provider": "meta",
+      "api_key": "在此填入 Meta Llama API Key",
+      "model": "以 Meta 控制台的模型 ID 为准"
+    },
+    {
+      "id": "my-muse",
+      "name": "缪斯",
+      "persona": "灵感型的创作搭档",
+      "work_name": "muse-test",
+      "role": "视觉灵感",
+      "provider": "muse",
+      "api_key": "test",
+      "model": "muse-test"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "_comment": "LuckyLillia（原 LLOneBot）OneBot v11 配置片段。整段放进 bin/llbot/data/instances/default/plugins.json 的 entries 里，或在 WebUI 的 OneBot 设置中照填。请将下方两个 token 替换为你自己生成的随机口令，并与 config/config.json 的 channels.qq.accessToken / webhookSecret 保持一致。",
+  "name": "@luckylillia-dev/plugin-onebot11",
+  "config": {
+    "connect": [
+      {
+        "type": "http",
+        "enable": true,
+        "host": "127.0.0.1",
+        "port": 3000,
+        "token": "在此填入你自己的 OneBot HTTP token（与 channels.qq.accessToken 一致）",
+        "reportSelfMessage": false,
+        "reportOfflineMessage": false,
+        "messageFormat": "array",
+        "debug": false
+      },
+      {
+        "type": "http-post",
+        "enable": true,
+        "url": "http://127.0.0.1:8787/api/qq/onebot",
+        "enableHeart": false,
+        "heartInterval": 60000,
+        "token": "在此填入你自己的 Webhook 口令（与 channels.qq.webhookSecret 一致）",
+        "reportSelfMessage": false,
+        "reportOfflineMessage": false,
+        "messageFormat": "array",
+        "debug": false
+      }
+    ]
+  }
+}

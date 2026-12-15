@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff8a5b">
+<title>暖屿 · 控制台</title>
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+<link rel="stylesheet" href="/admin/admin.css?v=2">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-logo">🏝</span>
+      <span class="brand-text"><b>暖屿</b><small>控制台</small></span>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-page="overview" class="on"><i>◈</i>总览</button>
+      <button data-page="tasks"><i>▤</i>任务</button>
+      <button data-page="logs"><i>≡</i>日志</button>
+      <button data-page="config"><i>⚙</i>配置</button>
+      <button data-page="settings"><i>◐</i>设置</button>
+    </nav>
+    <div class="side-foot">
+      <a href="/" target="_blank" rel="noopener">打开暖屿 ↗</a>
+      <span id="sideVersion">v1.1.0</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="page-head">
+      <div>
+        <h1 id="pageTitle">总览</h1>
+        <p id="pageSub">暖屿网关运行状态</p>
+      </div>
+      <div class="head-actions">
+        <span class="status-pill" id="statusPill"><i></i><span>连接中</span></span>
+        <button class="icon-btn" id="themeBtn" title="切换主题">◐</button>
+        <button class="ghost-btn" id="tokenBtn">令牌</button>
+      </div>
+    </header>
+    <section id="content" class="content"><div class="skeleton">正在连接网关…</div></section>
+  </main>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<div id="tokenModal" class="modal" hidden>
+  <div class="modal-card">
+    <h3>需要访问令牌</h3>
+    <p class="muted">网关设置了 <code>GATEWAY_TOKEN</code>。令牌只保存在当前页面内存，不会写入本地存储。</p>
+    <input id="tokenInput" type="password" placeholder="粘贴访问令牌">
+    <div class="modal-actions">
+      <button class="ghost-btn" id="tokenCancel">取消</button>
+      <button class="primary-btn" id="tokenOk">确定</button>
+    </div>
+  </div>
+</div>
+
+<script src="/admin/admin.js?v=4"></script>
+</body>
+</html>
